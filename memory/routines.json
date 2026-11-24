@@ -1,0 +1,94 @@
+{
+ "version": 1,
+ "quiet_hours": "",
+ "routines": [
+  {
+   "id": "r893e6d",
+   "name": "Opening briefing",
+   "kind": "builtin",
+   "builtin": "briefing",
+   "text": "",
+   "trigger": {
+    "type": "startup"
+   },
+   "options": {
+    "news": true,
+    "news_topic": "top world news today",
+    "extra": ""
+   },
+   "deliver": "voice",
+   "agent": "general",
+   "minutes": 10,
+   "quiet": false,
+   "system": true,
+   "enabled": true,
+   "source": "",
+   "created": 1795448099.2022133,
+   "next_ts": 0.0,
+   "last_run": 1795467173.937828,
+   "runs": 24,
+   "last_result": "ran"
+  },
+  {
+   "id": "r105513",
+   "name": "Check-in",
+   "kind": "builtin",
+   "builtin": "checkin",
+   "text": "",
+   "trigger": {
+    "type": "idle",
+    "minutes": 15,
+    "cooldown": 20
+   },
+   "options": {
+    "focuses": [
+     "The user's active projects or goals, if any are stored: ask how something is going, or offer a relevant tip.",
+     "The time of day and the user's wellbeing: a warm check-in, a reminder to take a break, or something timely.",
+     "Something genuinely interesting or useful — a fact, a suggestion, or a question based on what you know about this person."
+    ]
+   },
+   "deliver": "voice",
+   "agent": "general",
+   "minutes": 10,
+   "quiet": true,
+   "system": true,
+   "enabled": true,
+   "source": "",
+   "created": 1795448099.213643,
+   "next_ts": 0.0,
+   "last_run": 1795457048.3414946,
+   "runs": 1,
+   "last_result": "ran"
+  },
+  {
+   "id": "r22d405",
+   "name": "News watch",
+   "kind": "builtin",
+   "builtin": "news_watch",
+   "text": "",
+   "trigger": {
+    "type": "time",
+    "rule": {
+     "type": "interval",
+     "minutes": 30,
+     "start": "00:00",
+     "end": "23:59"
+    }
+   },
+   "options": {},
+   "deliver": "voice",
+   "agent": "general",
+   "minutes": 10,
+   "quiet": true,
+   "system": true,
+   "enabled": true,
+   "source": "",
+   "created": 1795448099.2197833,
+   "next_ts": 1795550400.0,
+   "last_run": 1795548711.8357968,
+   "runs": 7,
+   "last_result": "ran"
+  }
+ ],
+ "seeded": true
+}

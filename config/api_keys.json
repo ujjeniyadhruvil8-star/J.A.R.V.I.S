@@ -1,0 +1,27 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "gemini_api_key": "AQ.Ab8RN6JaC9WAQ_EbcUF83hzwgi0mg1h99ciBkJhS8KK1w0K23A",
+    "voice_name": "Charon",
+    "assistant_name": "JARVIS",
+    "user_name": "Dhruvil",
+    "ui_color": "#00d5ff",
+    "input_device": "",
+    "output_device": "",
+    "hud_style": "core",
+    "push_to_talk_enabled": true,
+    "morning_brief_enabled": true,
+    "providers": {
+        "mode": "gemini",
+        "pipeline": {
+            "stt": "",
+            "llm": "",
+            "tts": ""
+        },
+        "creds": {},
+        "sidecar": "",
+        "sidecar_first": false,
+        "coding": ""
+    },
+    "wake_word_enabled": true
+}

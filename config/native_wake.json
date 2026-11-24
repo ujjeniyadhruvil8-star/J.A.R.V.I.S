@@ -1,0 +1,7 @@
+{
+  "engine": "native_spectral",
+  "phrase": "Hey Jarvis",
+  "sample_rate": 16000,
+  "created_at": 1795466105.191804,
+  "python_version": "3.15"
+}
